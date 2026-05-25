@@ -1,0 +1,159 @@
+/* --- Selector de elemento: body --- */
+body {
+  background-color: #f0f4f8;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  color: #222222;
+  margin: 0;
+  padding: 30px;
+}
+
+/* --- Selector de id: contenedor principal --- */
+#contenedor-principal {
+  background-color: #ffffff;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px 40px;
+  border: 2px solid #a0b4c8;
+  border-radius: 6px;
+}
+
+/* --- Selector de id: título principal --- */
+#titulo-formulario {
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  color: #1a3a5c;
+  text-align: center;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #1a3a5c;
+  padding-bottom: 10px;
+}
+
+/* --- Selector de clase: sección --- */
+.seccion {
+  background-color: #eaf1f8;
+  border: 1px solid #c3d4e3;
+  border-radius: 5px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+}
+
+/* --- Selector de clase: subtítulo --- */
+.subtitulo {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #1a3a5c;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* --- Selector de clase: campo --- */
+.campo {
+  margin-bottom: 14px;
+}
+
+/* --- Selector de elemento: label --- */
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 5px;
+}
+
+/* --- Selector de elemento: input --- */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  color: #222222;
+  background-color: #ffffff;
+  border: 1px solid #7a9cba;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #1a3a5c;
+  outline: none;
+}
+
+/* --- Selector de elemento: textarea --- */
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  font-family: Georgia, serif;
+  color: #222222;
+  background-color: #ffffff;
+  border: 1px solid #7a9cba;
+  border-radius: 4px;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+textarea:focus {
+  border-color: #1a3a5c;
+  outline: none;
+}
+
+/* --- Selector de id: sección intereses --- */
+#seccion-intereses {
+  background-color: #ddeaf5;
+}
+
+/* --- Selector de clase: instrucción --- */
+.instruccion {
+  font-size: 14px;
+  color: #555555;
+  margin: 0 0 10px 0;
+}
+
+/* --- Selector de clase: grupo checkboxes --- */
+.grupo-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* --- Selector de clase: etiqueta-checkbox --- */
+.etiqueta-checkbox {
+  font-size: 14px;
+  font-weight: normal;
+  color: #333333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* --- Selector de elemento: input checkbox --- */
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* --- Selector de id: botón de registro --- */
+#boton-registro {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #1a3a5c;
+  border: 2px solid #0d2340;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#boton-registro:hover {
+  background-color: #0d2340;
+}
